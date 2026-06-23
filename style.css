@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: rgb(255, 249, 242);
+}
+
+header{
+    background-color: antiquewhite;
+    padding: 20px;
+    border-bottom: 3px solid black;
+    justify-content: space-between;
+    display: flex;
+}
+
+header button{
+    background-color: green;
+    color: white;
+    padding: 0 20px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.form-input{
+    position: absolute;
+    background-color: aliceblue;
+    left: 40%;
+    border: 2px solid black;
+    padding: 20px;
+    width: 300px;
+    margin: 20px;
+}
+
+.library-container{
+    padding: 20px;
+    display: flex;
+    width: auto;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.book-card{
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.hidden{
+    display: none;
+}
+
+button{
+    cursor: pointer;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Library</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Library</h1>
+        <button id="create-new-book">Create New Book</button>
+    </header>
+
+    <div class="form-input hidden" id="form-input">
+        <div>
+            <label for="title">Title</label>
+            <input type="text" name="title" id="title">
+        </div>
+        <div>
+            <label for="title">Author</label>
+            <input type="text" name="author" id="author">
+        </div>
+        <div>
+            <label for="title">Page</label>
+            <input type="number" name="page" id="page">
+        </div>        
+        <div>
+            <label for="read">Read</label>
+            <input type="checkbox" name="read" id="read">
+        </div>
+        <button id="book-form-btn">Add Book</button>
+        <button id="close-form-btn">Cancel</button>
+    </div>
+
+    <div class="library-container" id="library-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
